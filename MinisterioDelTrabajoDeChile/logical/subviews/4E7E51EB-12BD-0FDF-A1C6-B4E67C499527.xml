@@ -1,0 +1,42 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="4E7E51EB-12BD-0FDF-A1C6-B4E67C499527">
+<createdBy>claudiomorales</createdBy>
+<modifiedBy>claudiomorales</modifiedBy>
+<createdTime>2025-09-08 15:54:11 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="5840CFAF-7789-02B0-64B9-417AF005F4CE" otype="Entity" vid="D7E5DBB8-C3C2-96E8-9C99-C458B3D0FCF9">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="42" y="185" width="189" height="210"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="5843F73A-EFF3-C5C7-B23B-1558CEDBBC3D" otype="Entity" vid="94823810-4233-C6FA-6086-D2F61EA65144">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="31" y="29" width="180" height="102"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="6A592E54-DA22-37A4-4A1E-F845E4393F87" otype="Entity" vid="B17CDCA0-9715-F37C-EF60-957E09919F96">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="339" y="315" width="182" height="71"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="92DF4E34-72C4-323E-C969-86DC067F77B3" otype="Entity" vid="32FAE95E-8541-0827-DDDC-0E6EC8DE2A73">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="606" y="57" width="154" height="80"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="B370F76A-C777-2B86-0877-46FAFB37673B" otype="Entity" vid="ED86FB8A-02DE-0839-68AB-BA522D496EA4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="341" y="182" width="166" height="83"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="E7B54D8E-35E9-3654-6EAD-D51C73189F44" otype="Entity" vid="D4BE2136-D636-3290-25E9-393BD11A5020">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="342" y="70" width="161" height="65"/>
+</OView>
+</objectViews>
+</Diagram>

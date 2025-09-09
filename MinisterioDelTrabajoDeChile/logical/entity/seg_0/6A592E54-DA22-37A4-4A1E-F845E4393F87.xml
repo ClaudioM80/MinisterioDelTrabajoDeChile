@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6A592E54-DA22-37A4-4A1E-F845E4393F87" name="POSTULANTE_PROFESION">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:10:53 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Iid_postulante" id="6BECF6F6-2837-1614-10D0-E5B0D680309A">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:11:20 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_profesion" id="776D0114-7A19-01B9-C32E-919F229DC655">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:11:51 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_obtencion" id="78AD036E-42CD-6867-491A-011C38DCDE2F">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:12:25 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AB68FB07-9CFD-3FE0-7035-47D778E6B4A9" name="POSTULANTE_PROFESION PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:11:32 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6BECF6F6-2837-1614-10D0-E5B0D680309A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

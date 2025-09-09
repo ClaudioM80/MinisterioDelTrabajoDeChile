@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B370F76A-C777-2B86-0877-46FAFB37673B" name="POSTULACION">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:06:59 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_postulacion" id="84C243A5-FDA6-38FB-3049-AEB3A67258B0">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:07:13 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_postulante" id="7C18DF17-2726-1408-ECA3-5289582BDA89">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:07:45 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_empresa" id="49EB24CF-0724-B24F-86A5-2DB987838F68">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:08:58 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_postulacion" id="3D474F51-395E-2EDE-3DCC-DC3BE1E9F3C7">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:10:24 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3823D224-002C-4C66-2E13-2ED4B3754789" name="POSTULACION PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:08:51 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>84C243A5-FDA6-38FB-3049-AEB3A67258B0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

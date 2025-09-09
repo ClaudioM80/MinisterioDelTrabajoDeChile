@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="92DF4E34-72C4-323E-C969-86DC067F77B3" name="EMPRESA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:13:25 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="nombre_empresa" id="625C3B76-C2A6-FDB4-2279-24B2D0D44E88">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:13:33 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sigla" id="67061222-8917-29DE-A0B5-9D723951FA28">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:14:02 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion_empresa" id="22FD8BC4-35C8-444F-2D9B-006260D03401">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:14:26 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D2D89C2E-283C-8CE8-5860-52DF13A327BE" name="EMPRESA PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-08 16:13:56 UTC</createdTime>
+<ownerDesignName>MinisterioDelTrabajoDeChile</ownerDesignName>
+<engineerTo>
+<item key="AD7744EB-1A38-A5AA-261F-28BE826D776C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>625C3B76-C2A6-FDB4-2279-24B2D0D44E88</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

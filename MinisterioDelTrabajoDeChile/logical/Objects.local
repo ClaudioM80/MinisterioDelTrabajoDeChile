@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="92DF4E34-72C4-323E-C969-86DC067F77B3" name="EMPRESA" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="5843F73A-EFF3-C5C7-B23B-1558CEDBBC3D" name="MINISTERIO DEL TRABAJO" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="E7B54D8E-35E9-3654-6EAD-D51C73189F44" name="PAIS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="B370F76A-C777-2B86-0877-46FAFB37673B" name="POSTULACION" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="5840CFAF-7789-02B0-64B9-417AF005F4CE" name="POSTULANTE" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="6A592E54-DA22-37A4-4A1E-F845E4393F87" name="POSTULANTE_PROFESION" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="DCAAEB36-1E03-70AF-7094-22798C9DEF2B" propertySourceId="" propertyTargetId=""/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>
